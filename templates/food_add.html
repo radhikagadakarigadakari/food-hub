@@ -1,0 +1,4 @@
+{% extends "index.html" %}
+{% set title = "Food Item" %}
+{% set fields = [('name','Food name','text',[]),('category_id','Category','select',categories),
+  ('price','Price (₹)','number',[]),('available','Available','select',[(1,'Yes'),(0,'No')])] %}

@@ -1,0 +1,11 @@
+{% extends "index.html" %}
+{% block content %}
+<div class="glass lift p-4 mx-auto mt-5" style="max-width:400px">
+  <h3 class="text-center mb-3">🍕 Welcome Back</h3>
+  <form method="post"><input type="hidden" name="_t" value="{{csrf}}">
+    <input class="form-control mb-3" name="username" placeholder="Username" required autofocus>
+    <input class="form-control mb-3" name="password" type="password" placeholder="Password" required>
+    <button class="btn btn-warning w-100">Login</button>
+  </form>
+</div>
+{% endblock %}

@@ -1,0 +1,17 @@
+{% extends "index.html" %}
+{% block content %}
+<div class="text-center my-5">
+  <h1 class="display-4 fw-bold">Delicious food, managed smartly</h1>
+  <p class="lead">Online Food Ordering Management System</p>
+  <a class="btn btn-warning btn-lg" href="{{url_for('form',kind='order')}}">Place an Order</a>
+</div>
+<div class="row g-4">
+  {% for k,icon,l in [('food','🍔','Food Items'),('category','📂','Categories'),('customer','👥','Customers'),('order','🧾','Orders')] %}
+  <div class="col-sm-6 col-lg-3">
+    <a class="glass lift d-block text-center p-4 text-decoration-none text-light" href="{{url_for('view',kind=k)}}">
+      <div class="display-3">{{icon}}</div><h5>{{l}}</h5>
+    </a>
+  </div>
+  {% endfor %}
+</div>
+{% endblock %}

@@ -1,0 +1,4 @@
+{% extends "index.html" %}
+{% set title = "Order" %}
+{% set fields = [('customer_id','Customer','select',customers),('food_id','Food item','select',foods),
+  ('quantity','Quantity','number',[]),('status','Status','select',statuses)] %}
